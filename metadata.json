@@ -1,0 +1,6 @@
+{
+  "name": "JURISMIND AI",
+  "description": "Understand the Law. Detect the Conflict. Engineer the Solution. Multi-agent AI legal-engineering intelligence platform for statutory conflict detection, architecture synthesis, and regulatory amendment simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
